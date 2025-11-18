@@ -1,0 +1,166 @@
+{
+  "id": "1",
+  "name": "Workflow 1",
+  "nodes": [
+    {
+      "id": "quick-action-review-card-1758725923232",
+      "type": "quick-action-review-card",
+      "x": 734,
+      "y": 441,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Review card",
+        "taskType": {
+          "id": "quick-action-review-card",
+          "name": "Review card",
+          "description": "Add review and approval steps",
+          "icon": "workflows",
+          "bgColor": "#2A2B32",
+          "borderColor": "#3A3B47",
+          "textColor": "#FFFFFF"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "6ff27601-9f44-459d-b2a9-6e100ac8658c",
+        "skipOnFail": true,
+        "subText": "827 assets"
+      }
+    },
+    {
+      "id": "entity-matching-ml-1758805709815",
+      "type": "entity-matching-ml",
+      "x": 347,
+      "y": 288,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "EM (ML)",
+        "taskType": {
+          "id": "entity-matching-ml",
+          "name": "Entity matching (ML)",
+          "description": "Match entities using machine learning",
+          "icon": "entity-matching",
+          "bgColor": "#F0F4FF",
+          "borderColor": "#C7D2FE",
+          "textColor": "#4338CA"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "1e88aaf4-2d57-4124-8ac5-247ac594e9c8",
+        "skipOnFail": true,
+        "subText": "827 assets"
+      }
+    },
+    {
+      "id": "transformation-1758873778331",
+      "type": "transformation",
+      "x": 131,
+      "y": 101,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Transformation",
+        "taskType": {
+          "id": "transformation",
+          "name": "Transformation",
+          "description": "Execute a SQL query",
+          "icon": "data-models",
+          "bgColor": "#D9FBFB",
+          "borderColor": "#BBEBEB",
+          "textColor": "#007D7C"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "d120dd82-2011-4cfb-97d6-c83de2a3fafc",
+        "subText": "827 assets",
+        "skipOnFail": true
+      }
+    },
+    {
+      "id": "function-1758873783304",
+      "type": "function",
+      "x": 692,
+      "y": 140,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Function",
+        "taskType": {
+          "id": "function",
+          "name": "Function",
+          "description": "Execute a Cognite function",
+          "icon": "functions",
+          "bgColor": "#E5F6FF",
+          "borderColor": "#BAE6FF",
+          "textColor": "#00539A"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "af3cf4f6-7204-47d0-93d9-67373ed20e47",
+        "subText": "827 assets",
+        "skipOnFail": true
+      }
+    },
+    {
+      "id": "dynamic-1758876191167",
+      "type": "dynamic",
+      "x": -193.84126984126985,
+      "y": 376,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Dynamic",
+        "taskType": {
+          "id": "dynamic",
+          "name": "Dynamic",
+          "description": "Execute a dynamic task",
+          "icon": "dynamic",
+          "bgColor": "#FFF3D5",
+          "borderColor": "#FFDC7F",
+          "textColor": "#AA5B00"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "ecadb580-570e-4855-8a01-aa3876c41268",
+        "subText": "827 assets",
+        "skipOnFail": true
+      }
+    },
+    {
+      "id": "diagram-detect-1758883851343",
+      "type": "diagram-detect",
+      "x": -265.76915884725383,
+      "y": 198.99060613901298,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Diagram detect",
+        "taskType": {
+          "id": "diagram-detect",
+          "name": "Diagram detect",
+          "description": "Find asset links in diagrams",
+          "icon": "diagram-parsing",
+          "bgColor": "#6929C4",
+          "borderColor": "#6929C4",
+          "textColor": "#6929C4"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "0aaf3917-68e1-4bd1-8729-54071166e42f",
+        "subText": "827 assets",
+        "skipOnFail": true
+      }
+    }
+  ],
+  "dataCards": [],
+  "connections": [
+    {
+      "id": "dynamic-1758876191167-right->entity-matching-ml-1758805709815-left-1758876218346",
+      "sourceId": "dynamic-1758876191167",
+      "targetId": "entity-matching-ml-1758805709815",
+      "sourceSide": "right",
+      "targetSide": "left"
+    }
+  ],
+  "pan": {
+    "x": 320.11875170531965,
+    "y": 15.306017066081926
+  },
+  "zoom": 0.8481260989902327,
+  "updatedAt": "2025-09-28T13:46:07.838Z"
+}

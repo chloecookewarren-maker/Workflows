@@ -1,0 +1,206 @@
+{
+  "id": "2",
+  "name": "Workflow 2",
+  "nodes": [
+    {
+      "id": "dynamic-1758801581175",
+      "type": "dynamic",
+      "x": 72,
+      "y": 391,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Dynamic",
+        "taskType": {
+          "id": "dynamic",
+          "name": "Dynamic",
+          "description": "Execute a dynamic task",
+          "icon": "dynamic",
+          "bgColor": "#FFF3D5",
+          "borderColor": "#FFDC7F",
+          "textColor": "#AA5B00"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "cd34bee9-8d68-4450-86c9-95587b7005a4",
+        "skipOnFail": true,
+        "subText": "827 assets"
+      }
+    },
+    {
+      "id": "subworkflow-1758801583048",
+      "type": "subworkflow",
+      "x": 292,
+      "y": 144,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Subworkflow",
+        "taskType": {
+          "id": "subworkflow",
+          "name": "Subworkflow",
+          "description": "Execute a subworkflow",
+          "icon": "workflows",
+          "bgColor": "#F6F2FF",
+          "borderColor": "#D4BBFF",
+          "textColor": "#6929C4"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "7cf63996-6245-4748-96cf-9413da9ed6e0",
+        "skipOnFail": true,
+        "subText": "827 assets"
+      }
+    },
+    {
+      "id": "entity-matching-rules-1758803016211",
+      "type": "entity-matching-rules",
+      "x": 796,
+      "y": 345,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Entity matching (rules)",
+        "taskType": {
+          "id": "entity-matching-rules",
+          "name": "Entity matching (rules)",
+          "description": "Match entities using rule-based logic",
+          "icon": "entity-matching",
+          "bgColor": "#F0F4FF",
+          "borderColor": "#C7D2FE",
+          "textColor": "#4338CA"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "f8698e48-22ed-4b0d-8fb9-a793cc94b34c",
+        "skipOnFail": true,
+        "subText": "827 assets"
+      }
+    },
+    {
+      "id": "entity-matching-ml-1758803026933",
+      "type": "entity-matching-ml",
+      "x": 820,
+      "y": 468,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Entity matching (ML)",
+        "taskType": {
+          "id": "entity-matching-ml",
+          "name": "Entity matching (ML)",
+          "description": "Match entities using machine learning",
+          "icon": "entity-matching",
+          "bgColor": "#F0F4FF",
+          "borderColor": "#C7D2FE",
+          "textColor": "#4338CA"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "a8e46318-aeba-40cc-819c-907a644e2190",
+        "skipOnFail": true,
+        "subText": "827 assets"
+      }
+    },
+    {
+      "id": "entity-matching-llm-1758803030720",
+      "type": "entity-matching-llm",
+      "x": 779,
+      "y": 573,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Entity matching (LLM)",
+        "taskType": {
+          "id": "entity-matching-llm",
+          "name": "Entity matching (LLM)",
+          "description": "Match entities using large language models",
+          "icon": "entity-matching",
+          "bgColor": "#F0F4FF",
+          "borderColor": "#C7D2FE",
+          "textColor": "#4338CA"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "30d37cf3-965b-40e4-b0e2-7ac5cc6d720e",
+        "skipOnFail": true,
+        "subText": "827 assets"
+      }
+    },
+    {
+      "id": "quick-action-data-input-output-1758803619894",
+      "type": "quick-action-data-input-output",
+      "x": 893,
+      "y": 707,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Data input/output",
+        "taskType": {
+          "id": "quick-action-data-input-output",
+          "name": "Data input/output",
+          "description": "Configure data connections",
+          "icon": "data-models",
+          "bgColor": "#2A2B32",
+          "borderColor": "#3A3B47",
+          "textColor": "#FFFFFF"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "89255c50-cf6e-422a-8ca3-ba0ffb5f3b34",
+        "skipOnFail": true,
+        "subText": "90 files"
+      }
+    },
+    {
+      "id": "quick-action-review-card-1758803621614",
+      "type": "quick-action-review-card",
+      "x": 1170,
+      "y": 565,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Review card",
+        "taskType": {
+          "id": "quick-action-review-card",
+          "name": "Review card",
+          "description": "Add review and approval steps",
+          "icon": "workflows",
+          "bgColor": "#2A2B32",
+          "borderColor": "#3A3B47",
+          "textColor": "#FFFFFF"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "b99b253e-ff9f-46ef-b61d-358d98526d28",
+        "skipOnFail": true,
+        "subText": "827 assets"
+      }
+    },
+    {
+      "id": "entity-matching-ml-1758803641505",
+      "type": "entity-matching-ml",
+      "x": 1049,
+      "y": 302,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Entity matching (ML)",
+        "taskType": {
+          "id": "entity-matching-ml",
+          "name": "Entity matching (ML)",
+          "description": "Match entities using machine learning",
+          "icon": "entity-matching",
+          "bgColor": "#F0F4FF",
+          "borderColor": "#C7D2FE",
+          "textColor": "#4338CA"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "e272b94a-d55d-4b64-8851-231a88e96710",
+        "skipOnFail": true,
+        "subText": "827 assets"
+      }
+    }
+  ],
+  "dataCards": [],
+  "connections": [],
+  "pan": {
+    "x": 185,
+    "y": 145.17902659167518
+  },
+  "zoom": 0.5,
+  "updatedAt": "2025-09-28T13:47:26.551Z"
+}

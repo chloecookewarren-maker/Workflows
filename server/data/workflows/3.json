@@ -1,0 +1,245 @@
+{
+  "id": "3",
+  "name": "Petrobras EM process Plant1",
+  "nodes": [
+    {
+      "id": "subworkflow-1758628141086",
+      "type": "subworkflow",
+      "x": 111,
+      "y": 404,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Subworkflow",
+        "taskType": {
+          "id": "subworkflow",
+          "name": "Subworkflow",
+          "description": "Execute a subworkflow",
+          "icon": "workflows",
+          "bgColor": "#F6F2FF",
+          "borderColor": "#D4BBFF",
+          "textColor": "#6929C4"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "583809bb-9f6e-46a6-87a0-35cafb67dc74",
+        "skipOnFail": true,
+        "subText": "827 assets"
+      }
+    },
+    {
+      "id": "cdf-request-1758628142485",
+      "type": "cdf-request",
+      "x": 1050.220789588042,
+      "y": 304.66957438119056,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "CDF request",
+        "taskType": {
+          "id": "cdf-request",
+          "name": "CDF request",
+          "description": "Execute a SQL query",
+          "icon": "cognite",
+          "bgColor": "#FDF1EF",
+          "borderColor": "#FFD7CF",
+          "textColor": "#8D3800"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "142a96c9-2399-4120-afd3-b3add359dba9",
+        "skipOnFail": true,
+        "subText": "827 assets"
+      }
+    },
+    {
+      "id": "quick-action-review-card-1758628148857",
+      "type": "quick-action-review-card",
+      "x": 1075.6497069012923,
+      "y": 569.6060332222349,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Review card",
+        "taskType": {
+          "id": "quick-action-review-card",
+          "name": "Review card",
+          "description": "Add review and approval steps",
+          "icon": "workflows",
+          "bgColor": "#2A2B32",
+          "borderColor": "#3A3B47",
+          "textColor": "#FFFFFF"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "3c8e5665-b09e-45f1-bbf8-9561cd8d1864",
+        "skipOnFail": true,
+        "subText": "827 assets"
+      }
+    },
+    {
+      "id": "subworkflow-1758634840357",
+      "type": "subworkflow",
+      "x": 178.92295127316132,
+      "y": 211.4368527129704,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Subworkflow",
+        "taskType": {
+          "id": "subworkflow",
+          "name": "Subworkflow",
+          "description": "Execute a subworkflow",
+          "icon": "workflows",
+          "bgColor": "#F6F2FF",
+          "borderColor": "#D4BBFF",
+          "textColor": "#6929C4"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "eb3bdb66-e86f-4edd-a238-f491fb5a3b9c",
+        "skipOnFail": true,
+        "subText": "827 assets"
+      }
+    },
+    {
+      "id": "dynamic-1758801562432",
+      "type": "dynamic",
+      "x": 668.4718032484559,
+      "y": 419.97219712038196,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Dynamic",
+        "taskType": {
+          "id": "dynamic",
+          "name": "Dynamic",
+          "description": "Execute a dynamic task",
+          "icon": "dynamic",
+          "bgColor": "#FFF3D5",
+          "borderColor": "#FFDC7F",
+          "textColor": "#AA5B00"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "0d7633e5-ae35-440c-be44-f1d362383a0d",
+        "skipOnFail": true,
+        "subText": "827 assets"
+      }
+    },
+    {
+      "id": "subworkflow-1758801564309",
+      "type": "subworkflow",
+      "x": 930,
+      "y": 139,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Subworkflow",
+        "taskType": {
+          "id": "subworkflow",
+          "name": "Subworkflow",
+          "description": "Execute a subworkflow",
+          "icon": "workflows",
+          "bgColor": "#F6F2FF",
+          "borderColor": "#D4BBFF",
+          "textColor": "#6929C4"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "55769f18-fe5d-451a-b10d-4eab2e368b91",
+        "skipOnFail": true,
+        "subText": "827 assets"
+      }
+    },
+    {
+      "id": "dynamic-1758803903183",
+      "type": "dynamic",
+      "x": 148.94508507672487,
+      "y": 726.5136107006294,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Dynamic",
+        "taskType": {
+          "id": "dynamic",
+          "name": "Dynamic",
+          "description": "Execute a dynamic task",
+          "icon": "dynamic",
+          "bgColor": "#FFF3D5",
+          "borderColor": "#FFDC7F",
+          "textColor": "#AA5B00"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "6b4d1e94-5128-4884-93fb-334dcde0b451",
+        "skipOnFail": true,
+        "subText": "827 assets"
+      }
+    },
+    {
+      "id": "subworkflow-1758803907498",
+      "type": "subworkflow",
+      "x": -83.23917848812695,
+      "y": -23.109868808749162,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Subworkflow",
+        "taskType": {
+          "id": "subworkflow",
+          "name": "Subworkflow",
+          "description": "Execute a subworkflow",
+          "icon": "workflows",
+          "bgColor": "#F6F2FF",
+          "borderColor": "#D4BBFF",
+          "textColor": "#6929C4"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "5d34d21d-ca25-4d79-884c-7756ab34a587",
+        "skipOnFail": true,
+        "subText": "827 assets"
+      }
+    },
+    {
+      "id": "entity-matching-ml-1758805215379",
+      "type": "entity-matching-ml",
+      "x": 489.5917379104999,
+      "y": 45.82367183486791,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "EM (ML)",
+        "taskType": {
+          "id": "entity-matching-ml",
+          "name": "Entity matching (ML)",
+          "description": "Match entities using machine learning",
+          "icon": "entity-matching",
+          "bgColor": "#F0F4FF",
+          "borderColor": "#C7D2FE",
+          "textColor": "#4338CA"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "257bd30d-068b-4439-852f-704d4c609902",
+        "skipOnFail": true,
+        "subText": "827 assets"
+      }
+    }
+  ],
+  "dataCards": [],
+  "connections": [
+    {
+      "id": "dynamic-1758801562432-left->subworkflow-1758634840357-right-1758805093433",
+      "sourceId": "dynamic-1758801562432",
+      "targetId": "subworkflow-1758634840357",
+      "sourceSide": "left",
+      "targetSide": "right"
+    },
+    {
+      "id": "dynamic-1758801562432-right->quick-action-review-card-1758628148857-left-1758805207585",
+      "sourceId": "dynamic-1758801562432",
+      "targetId": "quick-action-review-card-1758628148857",
+      "sourceSide": "right",
+      "targetSide": "left"
+    }
+  ],
+  "pan": {
+    "x": -101.99481103724139,
+    "y": 12.661624121616185
+  },
+  "zoom": 0.7283077964941992,
+  "updatedAt": "2025-09-28T14:16:06.519Z"
+}

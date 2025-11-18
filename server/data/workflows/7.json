@@ -1,0 +1,62 @@
+{
+  "id": "7",
+  "name": "Dynamic only",
+  "nodes": [
+    {
+      "id": "dynamic-1759066024814",
+      "type": "dynamic",
+      "x": 227,
+      "y": 216,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Dynamic",
+        "taskType": {
+          "id": "dynamic",
+          "name": "Dynamic",
+          "description": "Execute a dynamic task",
+          "icon": "dynamic",
+          "bgColor": "#FFF3D5",
+          "borderColor": "#FFDC7F",
+          "textColor": "#AA5B00"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "dec7aac5-0bae-4bc9-ae7f-ff9b5a1c3bc8",
+        "subText": "827 assets",
+        "skipOnFail": true
+      }
+    },
+    {
+      "id": "entity-matching-ml-train-1759066046596",
+      "type": "entity-matching-ml-train",
+      "x": 584,
+      "y": 255,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "EM (ML - train)",
+        "taskType": {
+          "id": "entity-matching-ml-train",
+          "name": "Entity matching (ML - train)",
+          "description": "Train ML models for entity matching",
+          "icon": "entity-matching",
+          "bgColor": "#F0F4FF",
+          "borderColor": "#C7D2FE",
+          "textColor": "#4338CA"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "d42c79a0-3530-4581-b775-fbfc78eb0902",
+        "subText": "827 assets",
+        "skipOnFail": true
+      }
+    }
+  ],
+  "dataCards": [],
+  "connections": [],
+  "pan": {
+    "x": 0,
+    "y": 0
+  },
+  "zoom": 1,
+  "updatedAt": "2025-09-28T13:27:28.023Z"
+}

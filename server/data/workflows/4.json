@@ -1,0 +1,432 @@
+{
+  "id": "4",
+  "name": "Entity Matching ML Pipeline New",
+  "nodes": [
+    {
+      "id": "entity-matching-ml-train-1758806100750",
+      "type": "entity-matching-ml-train",
+      "x": 937.757379568681,
+      "y": 844.1800111126248,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "EM (ML - train)",
+        "taskType": {
+          "id": "entity-matching-ml-train",
+          "name": "Entity matching (ML - train)",
+          "description": "Train ML models for entity matching",
+          "icon": "entity-matching",
+          "bgColor": "#F0F4FF",
+          "borderColor": "#C7D2FE",
+          "textColor": "#4338CA"
+        },
+        "title": "TS->Assets_IAA_Train",
+        "uuid": "422f2ca5-469c-4ca6-bd32-2069d92060a1",
+        "skipOnFail": true,
+        "subText": "model info?"
+      }
+    },
+    {
+      "id": "entity-matching-ml-predict-1758806103418",
+      "type": "entity-matching-ml-predict",
+      "x": 1452.8146761390774,
+      "y": 289.041878541053,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "EM (ML - predict)",
+        "taskType": {
+          "id": "entity-matching-ml-predict",
+          "name": "Entity matching (ML - predict)",
+          "description": "Use trained ML models for entity matching",
+          "icon": "entity-matching",
+          "bgColor": "#F0F4FF",
+          "borderColor": "#C7D2FE",
+          "textColor": "#4338CA"
+        },
+        "title": "TS->Assets_IAA_predict",
+        "uuid": "33227b4f-b120-4ebe-94ed-8636f8822a09",
+        "skipOnFail": true,
+        "subText": "827 assets"
+      }
+    },
+    {
+      "id": "quick-action-data-input-output-1758806477165",
+      "type": "quick-action-data-input-output",
+      "x": -180.27792416046412,
+      "y": 911.6490919335602,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Data input/output",
+        "taskType": {
+          "id": "quick-action-data-input-output",
+          "name": "Data input/output",
+          "description": "Configure data connections",
+          "icon": "data-models",
+          "bgColor": "#2A2B32",
+          "borderColor": "#3A3B47",
+          "textColor": "#FFFFFF"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "77e39a18-f258-4721-8824-7a3f81713790",
+        "skipOnFail": true,
+        "subText": "90 files"
+      }
+    },
+    {
+      "id": "quick-action-data-input-output-1758806493295",
+      "type": "quick-action-data-input-output",
+      "x": -186.5816714187908,
+      "y": 710.6427850453857,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Data input/output",
+        "taskType": {
+          "id": "quick-action-data-input-output",
+          "name": "Data input/output",
+          "description": "Configure data connections",
+          "icon": "data-models",
+          "bgColor": "#2A2B32",
+          "borderColor": "#3A3B47",
+          "textColor": "#FFFFFF"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "013c9782-23ce-4c30-a948-f35309919476",
+        "skipOnFail": true,
+        "subText": "90 files"
+      }
+    },
+    {
+      "id": "quick-action-trigger-1758806500969",
+      "type": "quick-action-trigger",
+      "x": -17.137269981944172,
+      "y": 157.9263454834494,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Trigger",
+        "taskType": {
+          "id": "quick-action-trigger",
+          "name": "Trigger",
+          "description": "Set up workflow triggers",
+          "icon": "lightning",
+          "bgColor": "#2A2B32",
+          "borderColor": "#3A3B47",
+          "textColor": "#FFFFFF"
+        },
+        "title": "Trigger: new files of P&ID type on plant1",
+        "uuid": "c7051813-3eef-4135-bfdc-c78619490eee",
+        "skipOnFail": true,
+        "subText": "Currently: 98.229 files"
+      }
+    },
+    {
+      "id": "quick-action-data-input-output-1758824317415",
+      "type": "quick-action-data-input-output",
+      "x": 1762.70733425137,
+      "y": 418.2452045687392,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Data input/output",
+        "taskType": {
+          "id": "quick-action-data-input-output",
+          "name": "Data input/output",
+          "description": "Configure data connections",
+          "icon": "data-models",
+          "bgColor": "#2A2B32",
+          "borderColor": "#3A3B47",
+          "textColor": "#FFFFFF"
+        },
+        "title": "Matched",
+        "uuid": "c83cb393-1722-46e5-bb61-718ca8eeed4d",
+        "skipOnFail": true,
+        "subText": "90 files"
+      }
+    },
+    {
+      "id": "entity-matching-rules-1758824397105",
+      "type": "entity-matching-rules",
+      "x": 623.8770724912794,
+      "y": 252.11591077426317,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "EM (rules)",
+        "taskType": {
+          "id": "entity-matching-rules",
+          "name": "Entity matching (rules)",
+          "description": "Match entities using rule-based logic",
+          "icon": "entity-matching",
+          "bgColor": "#F0F4FF",
+          "borderColor": "#C7D2FE",
+          "textColor": "#4338CA"
+        },
+        "title": "Rule-based",
+        "uuid": "35ee83dd-48c1-40e5-910b-b675cd7a81c4",
+        "skipOnFail": true,
+        "subText": "Auto-regex matching"
+      }
+    },
+    {
+      "id": "quick-action-data-input-output-1758824721174",
+      "type": "quick-action-data-input-output",
+      "x": 995.5054489679094,
+      "y": 527.7945733173688,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Data input/output",
+        "taskType": {
+          "id": "quick-action-data-input-output",
+          "name": "Data input/output",
+          "description": "Configure data connections",
+          "icon": "data-models",
+          "bgColor": "#2A2B32",
+          "borderColor": "#3A3B47",
+          "textColor": "#FFFFFF"
+        },
+        "title": "Matched",
+        "uuid": "b8020612-ea3c-43f2-81e4-b1bc3e414fa4",
+        "skipOnFail": true,
+        "subText": "90 files"
+      }
+    },
+    {
+      "id": "quick-action-data-input-output-1758826198823",
+      "type": "quick-action-data-input-output",
+      "x": 993.9056728321366,
+      "y": 400.6997081149122,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Data input/output",
+        "taskType": {
+          "id": "quick-action-data-input-output",
+          "name": "Data input/output",
+          "description": "Configure data connections",
+          "icon": "data-models",
+          "bgColor": "#2A2B32",
+          "borderColor": "#3A3B47",
+          "textColor": "#FFFFFF"
+        },
+        "title": "Unmatched",
+        "uuid": "ebfdc16f-a26b-495c-b1dc-9bd5328e9887",
+        "subText": "737 files",
+        "skipOnFail": true
+      }
+    },
+    {
+      "id": "quick-action-data-input-output-1758826640341",
+      "type": "quick-action-data-input-output",
+      "x": 75.8224350677886,
+      "y": 387.1623391508923,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Data input/output",
+        "taskType": {
+          "id": "quick-action-data-input-output",
+          "name": "Data input/output",
+          "description": "Configure data connections",
+          "icon": "data-models",
+          "bgColor": "#2A2B32",
+          "borderColor": "#3A3B47",
+          "textColor": "#FFFFFF"
+        },
+        "title": "Assets on Plant1",
+        "uuid": "b0bec540-c1cc-4845-87a3-fac2831f268e",
+        "subText": "198.029 assets",
+        "skipOnFail": true
+      }
+    },
+    {
+      "id": "entity-matching-rules-1758879964931",
+      "type": "entity-matching-rules",
+      "x": 212.4210030859854,
+      "y": 780.9225335869215,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "EM (rules)",
+        "taskType": {
+          "id": "entity-matching-rules",
+          "name": "Entity matching (rules)",
+          "description": "Match entities using rule-based logic",
+          "icon": "entity-matching",
+          "bgColor": "#F0F4FF",
+          "borderColor": "#C7D2FE",
+          "textColor": "#4338CA"
+        },
+        "title": "Rule building",
+        "uuid": "2e2f65f0-274d-44db-bab0-c28b97a3b29a",
+        "subText": "-",
+        "skipOnFail": true
+      }
+    },
+    {
+      "id": "quick-action-data-input-output-1758880039956",
+      "type": "quick-action-data-input-output",
+      "x": 530.4391334183256,
+      "y": 604.8863787249317,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Data input/output",
+        "taskType": {
+          "id": "quick-action-data-input-output",
+          "name": "Data input/output",
+          "description": "Configure data connections",
+          "icon": "data-models",
+          "bgColor": "#2A2B32",
+          "borderColor": "#3A3B47",
+          "textColor": "#FFFFFF"
+        },
+        "title": "Generated rules",
+        "uuid": "db70085d-faf5-4865-ada6-6f93b29d0d9d",
+        "subText": "90 files",
+        "skipOnFail": true
+      }
+    },
+    {
+      "id": "quick-action-data-input-output-1758880097487",
+      "type": "quick-action-data-input-output",
+      "x": 1403.8914528850626,
+      "y": 925.842006171971,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Data input/output",
+        "taskType": {
+          "id": "quick-action-data-input-output",
+          "name": "Data input/output",
+          "description": "Configure data connections",
+          "icon": "data-models",
+          "bgColor": "#2A2B32",
+          "borderColor": "#3A3B47",
+          "textColor": "#FFFFFF"
+        },
+        "title": "Trained EM-model",
+        "uuid": "f0ae9038-bc5e-406d-9288-a84ddd8e3f36",
+        "subText": "90 files",
+        "skipOnFail": true
+      }
+    }
+  ],
+  "dataCards": [],
+  "connections": [
+    {
+      "id": "quick-action-data-input-output-1758806477165-right->entity-matching-ml-train-1758806100750-left-1758806483602",
+      "sourceId": "quick-action-data-input-output-1758806477165",
+      "targetId": "entity-matching-ml-train-1758806100750",
+      "sourceSide": "right",
+      "targetSide": "left"
+    },
+    {
+      "id": "quick-action-data-input-output-1758806493295-right->entity-matching-ml-train-1758806100750-left-1758806496647",
+      "sourceId": "quick-action-data-input-output-1758806493295",
+      "targetId": "entity-matching-ml-train-1758806100750",
+      "sourceSide": "right",
+      "targetSide": "left"
+    },
+    {
+      "id": "quick-action-trigger-1758806500969-right->entity-matching-rules-1758824397105-left-1758824410832",
+      "sourceId": "quick-action-trigger-1758806500969",
+      "targetId": "entity-matching-rules-1758824397105",
+      "sourceSide": "right",
+      "targetSide": "left"
+    },
+    {
+      "id": "entity-matching-rules-1758824397105-right->entity-matching-ml-predict-1758806103418-left-1758825137166",
+      "sourceId": "entity-matching-rules-1758824397105",
+      "targetId": "entity-matching-ml-predict-1758806103418",
+      "sourceSide": "right",
+      "targetSide": "left"
+    },
+    {
+      "id": "entity-matching-ml-predict-1758806103418-right->quick-action-data-input-output-1758824317415-left-1758825249740",
+      "sourceId": "entity-matching-ml-predict-1758806103418",
+      "targetId": "quick-action-data-input-output-1758824317415",
+      "sourceSide": "right",
+      "targetSide": "left"
+    },
+    {
+      "id": "entity-matching-rules-1758824397105-right->quick-action-data-input-output-1758824721174-left-1758825435320",
+      "sourceId": "entity-matching-rules-1758824397105",
+      "targetId": "quick-action-data-input-output-1758824721174",
+      "sourceSide": "right",
+      "targetSide": "left"
+    },
+    {
+      "id": "entity-matching-rules-1758824397105-right->quick-action-data-input-output-1758826198823-left-1758826207662",
+      "sourceId": "entity-matching-rules-1758824397105",
+      "targetId": "quick-action-data-input-output-1758826198823",
+      "sourceSide": "right",
+      "targetSide": "left"
+    },
+    {
+      "id": "quick-action-data-input-output-1758826198823-right->entity-matching-ml-predict-1758806103418-left-1758826372118",
+      "sourceId": "quick-action-data-input-output-1758826198823",
+      "targetId": "entity-matching-ml-predict-1758806103418",
+      "sourceSide": "right",
+      "targetSide": "left"
+    },
+    {
+      "id": "quick-action-data-input-output-1758826640341-right->entity-matching-rules-1758824397105-left-1758826671684",
+      "sourceId": "quick-action-data-input-output-1758826640341",
+      "targetId": "entity-matching-rules-1758824397105",
+      "sourceSide": "right",
+      "targetSide": "left"
+    },
+    {
+      "id": "entity-matching-ml-train-1758806100750-right->entity-matching-ml-predict-1758806103418-left-1758826713509",
+      "sourceId": "entity-matching-ml-train-1758806100750",
+      "targetId": "entity-matching-ml-predict-1758806103418",
+      "sourceSide": "right",
+      "targetSide": "left"
+    },
+    {
+      "id": "quick-action-data-input-output-1758806493295-right->entity-matching-rules-1758879964931-left-1758880006477",
+      "sourceId": "quick-action-data-input-output-1758806493295",
+      "targetId": "entity-matching-rules-1758879964931",
+      "sourceSide": "right",
+      "targetSide": "left"
+    },
+    {
+      "id": "quick-action-data-input-output-1758806477165-right->entity-matching-rules-1758879964931-left-1758880008461",
+      "sourceId": "quick-action-data-input-output-1758806477165",
+      "targetId": "entity-matching-rules-1758879964931",
+      "sourceSide": "right",
+      "targetSide": "left"
+    },
+    {
+      "id": "entity-matching-rules-1758879964931-right->quick-action-data-input-output-1758880039956-left-1758880085040",
+      "sourceId": "entity-matching-rules-1758879964931",
+      "targetId": "quick-action-data-input-output-1758880039956",
+      "sourceSide": "right",
+      "targetSide": "left"
+    },
+    {
+      "id": "quick-action-data-input-output-1758880039956-right->entity-matching-rules-1758824397105-left-1758880090847",
+      "sourceId": "quick-action-data-input-output-1758880039956",
+      "targetId": "entity-matching-rules-1758824397105",
+      "sourceSide": "right",
+      "targetSide": "left"
+    },
+    {
+      "id": "entity-matching-ml-train-1758806100750-right->quick-action-data-input-output-1758880097487-left-1758880101387",
+      "sourceId": "entity-matching-ml-train-1758806100750",
+      "targetId": "quick-action-data-input-output-1758880097487",
+      "sourceSide": "right",
+      "targetSide": "left"
+    }
+  ],
+  "pan": {
+    "x": 138.76913870684655,
+    "y": 45.6730636512101
+  },
+  "zoom": 0.5358703330958388,
+  "updatedAt": "2025-09-28T14:16:09.809Z"
+}

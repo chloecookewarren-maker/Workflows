@@ -1,0 +1,62 @@
+{
+  "id": "6",
+  "name": "Workflow 6",
+  "nodes": [
+    {
+      "id": "subworkflow-1758880353996",
+      "type": "subworkflow",
+      "x": 566,
+      "y": 372,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "Subworkflow",
+        "taskType": {
+          "id": "subworkflow",
+          "name": "Subworkflow",
+          "description": "Execute a subworkflow",
+          "icon": "workflows",
+          "bgColor": "#F6F2FF",
+          "borderColor": "#D4BBFF",
+          "textColor": "#6929C4"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "e58a2e03-cb37-441b-b65a-38518dff9a9a",
+        "subText": "827 assets",
+        "skipOnFail": true
+      }
+    },
+    {
+      "id": "entity-matching-ml-predict-1758880356197",
+      "type": "entity-matching-ml-predict",
+      "x": 552,
+      "y": 743,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "EM (ML - predict)",
+        "taskType": {
+          "id": "entity-matching-ml-predict",
+          "name": "Entity matching (ML - predict)",
+          "description": "Use trained ML models for entity matching",
+          "icon": "entity-matching",
+          "bgColor": "#F0F4FF",
+          "borderColor": "#C7D2FE",
+          "textColor": "#4338CA"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "f9de6db7-0cbe-4cbc-8b12-c1cff2e4d1ff",
+        "subText": "827 assets",
+        "skipOnFail": true
+      }
+    }
+  ],
+  "dataCards": [],
+  "connections": [],
+  "pan": {
+    "x": 0,
+    "y": 0
+  },
+  "zoom": 1,
+  "updatedAt": "2025-09-28T13:47:24.602Z"
+}

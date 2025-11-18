@@ -1,0 +1,38 @@
+{
+  "id": "5",
+  "name": "Workflow 5",
+  "nodes": [
+    {
+      "id": "entity-matching-rules-1758900079939",
+      "type": "entity-matching-rules",
+      "x": 286,
+      "y": 205,
+      "width": 300,
+      "height": 113,
+      "data": {
+        "label": "EM (rules)",
+        "taskType": {
+          "id": "entity-matching-rules",
+          "name": "Entity matching (rules)",
+          "description": "Match entities using rule-based logic",
+          "icon": "entity-matching",
+          "bgColor": "#F0F4FF",
+          "borderColor": "#C7D2FE",
+          "textColor": "#4338CA"
+        },
+        "title": "Demo-12345.....lorem-ABC123456789",
+        "uuid": "c389afa4-3171-454e-bf04-b9c0f5ec948b",
+        "subText": "827 assets",
+        "skipOnFail": true
+      }
+    }
+  ],
+  "dataCards": [],
+  "connections": [],
+  "pan": {
+    "x": 0,
+    "y": 0
+  },
+  "zoom": 1,
+  "updatedAt": "2025-09-28T13:47:22.308Z"
+}
